@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#064b35">
+  <meta name="description" content="The official digital platform of MUSLIHUUN GROUP.">
+  <title>MUSLIHUUN GROUP</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="MUSLIHUUN GROUP home">
+      <span class="brand-mark" aria-hidden="true">MG</span>
+      <span><strong>MUSLIHUUN</strong><small>GROUP</small></span>
+    </a>
+    <div class="header-actions">
+      <select id="language" aria-label="Choose language">
+        <option value="en">English</option><option value="sw">Kiswahili</option>
+        <option value="ar">العربية</option><option value="de">Deutsch</option>
+        <option value="zh">中文</option><option value="fr">Français</option>
+      </select>
+      <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <nav class="nav" id="nav">
+    <a href="#home" data-i18n="navHome">Home</a><a href="#about" data-i18n="navAbout">About</a>
+    <a href="#sectors" data-i18n="navSectors">Sectors</a><a href="#projects" data-i18n="navProjects">Projects</a>
+    <a href="#volunteer" data-i18n="navVolunteer">Volunteer</a><a href="#donate" data-i18n="navDonate">Donate</a>
+    <a href="#transparency" data-i18n="navTransparency">Transparency</a><a href="#contact" data-i18n="navContact">Contact</a>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow" data-i18n="eyebrow">Faith-inspired service • Education • Development</span>
+        <h1>MUSLIHUUN GROUP</h1>
+        <p class="slogan">Together We Build The Ummah</p>
+        <p class="hero-copy" data-i18n="heroCopy">A community-focused initiative working for positive change through faith, knowledge and service.</p>
+        <div class="hero-buttons"><a class="button primary" href="#projects" data-i18n="explore">Explore our work</a><a class="button outline" href="#volunteer" data-i18n="join">Become a volunteer</a></div>
+      </div>
+      <div class="hero-emblem" aria-label="MUSLIHUUN GROUP emblem placeholder"><span>MG</span><small>OFFICIAL APP</small></div>
+    </section>
+
+    <section class="stats" aria-label="Organisation overview">
+      <div><strong>5</strong><span data-i18n="sectorsLabel">Sectors</span></div>
+      <div><strong>2</strong><span data-i18n="projectsLabel">Featured projects</span></div>
+      <div><strong>6</strong><span data-i18n="languagesLabel">Languages</span></div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading"><span class="eyebrow" data-i18n="who">WHO WE ARE</span><h2 data-i18n="aboutTitle">Building a stronger, compassionate Ummah</h2></div>
+      <p class="lead" data-i18n="aboutText">MUSLIHUUN GROUP is an Islamic humanitarian and development initiative committed to positive change through faith-inspired service, education, youth empowerment, environmental stewardship and community development.</p>
+      <div class="info-grid">
+        <article class="info-card"><h3 data-i18n="vision">Our Vision</h3><p data-i18n="visionText">To build a strong, knowledgeable, compassionate and empowered Ummah that contributes positively to society.</p></article>
+        <article class="info-card"><h3 data-i18n="mission">Our Mission</h3><p data-i18n="missionText">To promote positive change through education, environmental stewardship, youth empowerment, community service and da’wah while upholding Islamic values, integrity and excellence.</p></article>
+        <article class="info-card"><h3 data-i18n="values">Core Values</h3><p data-i18n="valuesText">Faith • Integrity • Knowledge • Community Service • Accountability • Compassion</p></article>
+      </div>
+    </section>
+
+    <section class="section tinted" id="sectors">
+      <div class="section-heading"><span class="eyebrow" data-i18n="ourStructure">OUR WORK</span><h2 data-i18n="fiveSectors">Our Five Sectors</h2></div>
+      <div class="card-grid">
+        <article class="sector-card"><span class="card-icon">🌱</span><h3>Muslihuun Green Movement</h3><p data-i18n="greenText">Environmental awareness, tree planting, conservation and a cleaner environment.</p></article>
+        <article class="sector-card"><span class="card-icon">🤝</span><h3>Muslihuun Charity Walk</h3><p data-i18n="charityText">Community visits, charitable support, fundraising and assistance to people in need.</p></article>
+        <article class="sector-card"><span class="card-icon">📖</span><h3>Muslihuun Da’wah Program</h3><p data-i18n="dawahText">Islamic education, reminders, good character and strengthening faith.</p></article>
+        <article class="sector-card"><span class="card-icon">🎓</span><h3>Muslihuun Youth Empowerment</h3><p data-i18n="youthText">Youth education, leadership, skills development and entrepreneurship.</p></article>
+        <article class="sector-card"><span class="card-icon">🏘️</span><h3>Muslihuun Community Development</h3><p data-i18n="communityText">Practical projects that improve community facilities and local well-being.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading"><span class="eyebrow" data-i18n="ourImpact">OUR IMPACT</span><h2 data-i18n="projectsTitle">Projects</h2></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-top completed" data-i18n="completed">COMPLETED</div><div class="project-body"><span class="project-code">MG/MCW001026</span><h3>Al-Walidayn Boys’ Rescue Center Visit</h3><p data-i18n="orphanageDesc">A community visit with interaction, a motivational address, refreshments and engagement with 87 boys.</p><dl><dt data-i18n="location">Location</dt><dd>Ganja La Simba, Kwale County, Kenya</dd><dt data-i18n="sector">Sector</dt><dd>Muslihuun Charity Walk</dd></dl></div></article>
+        <article class="project-card"><div class="project-top proposed" data-i18n="proposed">PROPOSED</div><div class="project-body"><span class="project-code">MG/MCD002026</span><h3>Proposed Renovation of Masjid Taqwa</h3><p data-i18n="masjidDesc">A proposed community development project supporting the local Muslim community.</p><dl><dt data-i18n="location">Location</dt><dd>Hindi Magogoni, Lamu County, Kenya</dd><dt data-i18n="sector">Sector</dt><dd>Muslihuun Community Development</dd></dl></div></article>
+      </div>
+    </section>
+
+    <section class="section tinted" id="volunteer">
+      <div class="section-heading"><span class="eyebrow" data-i18n="getInvolved">GET INVOLVED</span><h2 data-i18n="volunteerTitle">Become a Volunteer</h2><p data-i18n="volunteerIntro">Share your skills and time to support meaningful community work.</p></div>
+      <form id="volunteerForm" class="form-card">
+        <label><span data-i18n="fullName">Full name</span><input name="name" required maxlength="100" autocomplete="name"></label>
+        <label><span data-i18n="email">Email address</span><input name="email" type="email" required autocomplete="email"></label>
+        <label><span data-i18n="phone">Phone number (optional)</span><input name="phone" type="tel" autocomplete="tel"></label>
+        <label><span data-i18n="interest">Area of interest</span><select name="interest" required><option value="">Select a sector</option><option>Green Movement</option><option>Charity Walk</option><option>Da’wah Program</option><option>Youth Empowerment</option><option>Community Development</option></select></label>
+        <label class="full"><span data-i18n="message">A short message</span><textarea name="message" rows="3" maxlength="1000"></textarea></label>
+        <button class="button primary" type="submit" data-i18n="sendApplication">Prepare volunteer application</button>
+        <p class="form-note" data-i18n="formNote">This starter version opens an email draft; it does not store your information online.</p>
+      </form>
+    </section>
+
+    <section class="section" id="donate">
+      <div class="section-heading"><span class="eyebrow" data-i18n="support">SUPPORT OUR WORK</span><h2 data-i18n="donateTitle">Make a Contribution</h2><p data-i18n="donateIntro">Choose a contribution method and verify the recipient details before sending.</p></div>
+      <div class="donation-grid">
+        <article class="info-card"><h3>M-PESA — Pochi la Biashara</h3><p class="payment-number">0768849952</p><p>Account name: <strong>SAHARA WILL APPEAR</strong></p><p class="form-note" data-i18n="verify">Please confirm the displayed recipient name before completing your contribution.</p></article>
+        <article class="info-card"><h3 data-i18n="bankTransfer">Bank transfer</h3><p data-i18n="bankPending">Official bank details will be published after verification.</p></article>
+        <article class="info-card"><h3 data-i18n="international">International contributions</h3><p data-i18n="internationalPending">International payment arrangements will be announced when available.</p></article>
+      </div>
+    </section>
+
+    <section class="section tinted" id="transparency">
+      <div class="section-heading"><span class="eyebrow" data-i18n="accountability">ACCOUNTABILITY</span><h2 data-i18n="transparencyTitle">Financial Transparency</h2><p data-i18n="transparencyIntro">Project financial information will be published here when verified records are available.</p></div>
+      <div class="transparency-grid"><div class="transparency-item"><span data-i18n="individualDonations">Individual donations</span><strong data-i18n="withPermission">With donor permission</strong></div><div class="transparency-item"><span data-i18n="fundsRaised">Total funds collected</span><strong data-i18n="awaitingRecords">Awaiting verified records</strong></div><div class="transparency-item"><span data-i18n="expenditure">Total expenditure</span><strong data-i18n="awaitingRecords">Awaiting verified records</strong></div><div class="transparency-item"><span data-i18n="balance">Remaining balance</span><strong data-i18n="awaitingRecords">Awaiting verified records</strong></div></div>
+      <p class="form-note" data-i18n="reportsNote">Downloadable reports will be added once approved financial reports are ready.</p>
+    </section>
+
+    <section class="section contact-section" id="contact"><div><span class="eyebrow" data-i18n="contactUs">CONTACT US</span><h2>MUSLIHUUN GROUP</h2><p>Kenya</p><a href="mailto:muslihuungroup@gmail.com">muslihuungroup@gmail.com</a></div><div class="contact-quote">“Together We Build The Ummah.”</div></section>
+  </main>
+  <footer><span>© 2026 MUSLIHUUN GROUP</span><span data-i18n="footer">Faith • Integrity • Knowledge • Service</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
